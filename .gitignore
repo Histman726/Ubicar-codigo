@@ -18,3 +18,4 @@ Assets/AssetStoreTools*
 *.opendb
 *.VC.db
 *.pidb.meta
+Packages/com.ptc.vuforia.engine-*.tgz
